@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://nhlosenhlem-ship-it.github.io/nhlelo-website/sitemap.xml
